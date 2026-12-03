@@ -1,345 +1,212 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:2563EB&height=220&section=header&text=Omm%20Prakash%20Baral&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Backend%20Development%20%7C%20Cloud%20Engineering&descAlignY=58&descSize=17"/>
+# ⚡ Omm Prakash Baral
 
+### 🐍 Python Backend Developer | 🌐 MERN Stack Engineer | 🤖 AI Integration Enthusiast
+
+Building scalable backend services, full-stack web applications, and local LLM integrations.
+
+<br/>
+
+<!-- ANIMATED TYPING BANNER -->
 <a href="https://github.com/OmmPrakashBaral1">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Backend+Developer;Building+APIs+that+power+applications;Exploring+Scalable+System+Architecture;From+Local+Development+to+Cloud+Deployment"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Final-Year+B.Tech+Computer+Science+%26+Engineering;Specializing+in+FastAPI%2C+Async+Python+%26+REST+APIs;Building+Full-Stack+MERN+Applications;Integrating+Local+AI%2FLLMs+with+Ollama+%26+LangChain;Creator+of+Sellora+-+Digital+Marketplace" alt="Typing Banner" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![Repositories](https://img.shields.io/badge/Explore-Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmmPrakashBaral1?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/OmmPrakashBaral1?style=for-the-badge&logo=github&label=Follow&color=2563EB)](https://github.com/OmmPrakashBaral1?tab=followers)
+<!-- TOP METRIC BADGES -->
+<p align="center">
+  <a href="https://github.com/OmmPrakashBaral1">
+    <img src="https://img.shields.io/github/followers/OmmPrakashBaral1?style=for-the-badge&logo=github&color=0e75b6&labelColor=16161a" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/OmmPrakashBaral1?tab=repositories">
+    <img src="https://img.shields.io/github/stars/OmmPrakashBaral1?style=for-the-badge&logo=github&color=2cb67d&labelColor=16161a" alt="GitHub Stars"/>
+  </a>
+  <a href="https://komarev.com/ghpvc/?username=OmmPrakashBaral1&style=for-the-badge&color=0e75b6">
+    <img src="https://komarev.com/ghpvc/?username=OmmPrakashBaral1&style=for-the-badge&color=0e75b6&labelColor=16161a" alt="Profile Views"/>
+  </a>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=OmmPrakashBaral1&style=flat-square&color=2563EB)
+<!-- SOCIAL & CONTACT BADGES -->
+<p align="center">
+  <a href="https://github.com/OmmPrakashBaral1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/ommprakashbaral1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ommprakashbaral77@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Engineering Profile & Overview
 
-I'm a final-year Computer Science & Engineering student from Odisha, India, focused on backend software development and cloud technologies.
+I am a final-year B.Tech Computer Science student passionate about building clean, performant, and scalable applications. My primary focus revolves around **asynchronous Python backend development**, modern **full-stack MERN architectures**, and practical **AI integrations**.
 
-I enjoy designing APIs, modeling databases, implementing secure authentication, and understanding how applications work behind the scenes.
-
-My current focus is building practical backend systems using Python and JavaScript while exploring scalable software architecture and cloud infrastructure.
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Omm Prakash Baral"
-        self.role = "Aspiring Backend Developer"
-        self.location = "Odisha, India"
-
-        self.languages = [
-            "Python",
-            "JavaScript",
-            "Java",
-            "SQL"
-        ]
-
-        self.current_focus = [
-            "Backend Engineering",
-            "REST API Development",
-            "System Design",
-            "Cloud Computing"
-        ]
-
-        self.projects = [
-            "CampusConnect",
-            "Sellora"
-        ]
-
-    def ambition(self):
-        return "Build reliable software that solves real-world problems."
-```
-
-- 🔭 Currently building **CampusConnect & Sellora**
-- 🌱 Learning **Microservices and System Design**
-- 💬 Ask me about **Python, FastAPI, REST APIs, SQL and AWS**
-- 🤝 Open to **Software Engineering opportunities and collaborations**
-- 🎯 Interested in **Backend Architecture and Distributed Systems**
+* 🎓 **Education:** Final-year B.Tech Computer Science and Engineering Student
+* 🐍 **Backend Core:** Designing RESTful APIs, async microservices, and database models using **FastAPI**, **Flask**, and **SQLAlchemy**.
+* 🌐 **Full-Stack Ecosystem:** Crafting responsive frontends and backends with **MongoDB**, **Express.js**, **React.js**, and **Node.js**.
+* 🤖 **AI & LLMs:** Exploring production AI workflows, RAG systems, and on-premise inference with **Ollama**.
+* ☁️ **DevOps & Infrastructure:** Experience in containerizing apps with **Docker**, deploying on **AWS/Azure**, and managing CI/CD workflows via **Git**.
+* 🔨 **Current Endeavor:** Architecting **Sellora**, a digital product e-commerce marketplace.
+* 📫 **Reach Out:** [ommprakashbaral77@gmail.com](mailto:ommprakashbaral77@gmail.com)
 
 ---
 
-## ⚡ Engineering Toolkit
+## 🛠️ Complete Technical Arsenal
 
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,java&theme=dark"/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark"/>
-
-### Database Technologies
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark"/>
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux&theme=dark"/>
-
-### Frontend Technologies
-
-<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
-
-</div>
-
----
-
-## 🚀 Selected Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🎓 CampusConnect</h3>
-
-A college-specific student marketplace designed to enable verified peer-to-peer services within university campuses.
-
-<b>Technology Stack</b>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,react&theme=dark"/>
-
-<br/><br/>
-
-<details>
-<summary><b>Explore Engineering Features</b></summary>
-
-<br/>
-
-- Multi-tenant architecture
-- JWT authentication
-- Role-based access control
-- College-specific data isolation
-- Student verification
-- Service request lifecycle
-- Messaging and moderation
-
-</details>
-
-<br/>
-
-<a href="https://github.com/OmmPrakashBaral1/CampusConnect">
-<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🛒 Sellora</h3>
-
-A marketplace backend project focused on secure authentication, modular APIs, product management and order processing.
-
-<b>Technology Stack</b>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark"/>
-
-<br/><br/>
-
-<details>
-<summary><b>Explore Engineering Features</b></summary>
-
-<br/>
-
-- RESTful API architecture
-- JWT access and refresh tokens
-- User authentication
-- Role-based authorization
-- SQLAlchemy ORM
-- Modular backend structure
-- API endpoint testing
-
-</details>
-
-<br/>
-
-<a href="https://github.com/OmmPrakashBaral1?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="25%"><b>Programming Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,js,c,cpp&perline=8" alt="Languages"/>
+      <br/><i>Python 3.12+, JavaScript (ES6+), C, C++</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%"><b>Backend & API Frameworks</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&perline=8" alt="Backend Stack"/>
+      <br/><i>FastAPI, Asyncio, RESTful APIs, JWT Auth, Pydantic, Node.js, Express.js</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%"><b>Frontend & UI Design</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind&perline=8" alt="Frontend Stack"/>
+      <br/><i>React.js, HTML5, CSS3, Bootstrap, Tailwind CSS</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%"><b>Databases & ORMs</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=8" alt="Databases"/>
+      <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+      <br/><i>PostgreSQL, MySQL, Microsoft SQL Server, MongoDB, SQLAlchemy ORM</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%"><b>DevOps, Cloud & Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,postman,vscode&perline=8" alt="DevOps Tools"/>
+      <br/><i>Docker Containers, AWS Cloud, Microsoft Azure, Git, Postman, VS Code</i>
+    </td>
+  </tr>
 </table>
 
-> Both projects are currently under development.
+> **Key Architecture Concepts:** `RESTful Architecture` · `JWT Authentication` · `Pydantic Data Validation` · `SQLAlchemy ORM` · `Ollama Local Inference` · `Role-Based Access Control (RBAC)` · `CI/CD Pipelines`
 
 ---
 
-## ☁️ Professional Experience
+## 🚀 Key Featured Projects
 
-<details>
-<summary><b>Cloud Intern — A2R Software Consulting Pvt. Ltd.</b></summary>
-
-<br/>
-
-Gained hands-on experience in cloud infrastructure, containerized applications and automated deployment workflows.
-
-### Engineering Exposure
-
-- AWS Elastic Container Registry (ECR)
-- AWS Elastic Container Service (ECS Fargate)
-- Amazon RDS with PostgreSQL
-- Docker containerization
-- GitHub Actions CI/CD pipelines
-- IAM and cloud networking
-- Application deployment and health checks
-
-### Deployment Workflow
-
-```mermaid
-flowchart LR
-    A[Source Code] --> B[GitHub]
-    B --> C[GitHub Actions]
-    C --> D[Docker Build]
-    D --> E[Amazon ECR]
-    E --> F[ECS Fargate]
-    F --> G[(Amazon RDS)]
-```
-
-</details>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛍️ Sellora</h3>
+      <p align="center"><b>Digital Product E-Commerce Marketplace</b></p>
+      <p align="center">
+        <a href="https://github.com/OmmPrakashBaral1/sellora">
+          <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" alt="View Sellora"/>
+        </a>
+      </p>
+      <hr/>
+      <p>A full-featured digital product marketplace designed for sellers to list digital products and buyers to purchase and download assets securely.</p>
+      <ul>
+        <li><b>Technologies:</b> Python, FastAPI, SQLAlchemy, JWT Authentication, SQL</li>
+        <li><b>Architecture Highlights:</b> Role-based access control (RBAC), protected digital asset storage, asynchronous database transaction handling, and secure password hashing.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 AI Project Mentor</h3>
+      <p align="center"><b>LLM-Powered Guidance & System Architect</b></p>
+      <p align="center">
+        <a href="https://github.com/OmmPrakashBaral1?tab=repositories">
+          <img src="https://img.shields.io/badge/VIEW%20REPOSITORIES-181717?style=for-the-badge&logo=github" alt="Explore Repositories"/>
+        </a>
+      </p>
+      <hr/>
+      <p>An interactive AI-driven guidance platform that generates tailored project blueprints, tech stack recommendations, and intelligent code review feedback.</p>
+      <ul>
+        <li><b>Technologies:</b> Python, FastAPI, React, MS SQL Server, Ollama LLM</li>
+        <li><b>Architecture Highlights:</b> On-premise local LLM inference integration, Pydantic validation models, real-time AI response parsing, and React state management.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🌐 Developer Portfolio</h3>
+      <p align="center">
+        <a href="https://github.com/OmmPrakashBaral1/dev-portfolio">
+          <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-181717?style=for-the-badge&logo=github" alt="View Portfolio"/>
+        </a>
+      </p>
+      <p align="center">A responsive portfolio web app demonstrating project engineering capabilities, system designs, interactive UI components, and technical writing.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🏗️ Backend Engineering
-
-My conceptual approach to designing backend applications:
-
-```mermaid
-flowchart TD
-    A[Client Application] --> B[REST API]
-    B --> C[Authentication]
-    C --> D[Request Validation]
-    D --> E[Business Logic]
-    E --> F[Data Access Layer]
-    F --> G[(Database)]
-    E --> H[API Response]
-
-    style B fill:#2563EB,color:#fff
-    style E fill:#2563EB,color:#fff
-    style G fill:#142B45,color:#fff
-```
+## 🏆 GitHub Achievements & Milestones
 
 <div align="center">
-
-`Clean Architecture` • `Secure APIs` • `Database Design`
-
-`Maintainability` • `Scalability` • `Cloud Deployment`
-
+  <a href="https://github-profile-trophy.vercel.app/?username=OmmPrakashBaral1&theme=tokyonight">
+    <img width="100%" src="https://github-profile-trophy.vercel.app/?username=OmmPrakashBaral1&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=6" alt="GitHub Profile Trophies"/>
+  </a>
 </div>
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Analytics & Repository Metrics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=OmmPrakashBaral1&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=OmmPrakashBaral1&theme=github-dark-blue&hide_border=true&background=0D1117"/>
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmmPrakashBaral1&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF"/>
-
+  <table border="0" width="100%">
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/OmmPrakashBaral1">
+          <img width="100%" src="https://github-readme-stats.vercel.app/api?username=OmmPrakashBaral1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/OmmPrakashBaral1">
+          <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmmPrakashBaral1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## 📊 Contribution Activity
+## 🔥 Contribution Streak & Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OmmPrakashBaral1&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true"/>
-
+  <a href="https://github.com/OmmPrakashBaral1">
+    <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=OmmPrakashBaral1&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  </a>
 </div>
 
-<!--
-Contribution snake animation.
-Uncomment after configuring the GitHub Actions workflow.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmmPrakashBaral1/OmmPrakashBaral1/output/github-contribution-grid-snake-dark.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/OmmPrakashBaral1/OmmPrakashBaral1/output/github-contribution-grid-snake.svg"/>
-</picture>
--->
-
 ---
 
-## 🌱 Currently Exploring
+## 📈 Activity Heatmap & Contribution Graph
 
-<details>
-<summary><b>Advanced Backend Engineering</b></summary>
+<div align="center">
+  <a href="https://github-readme-activity-graph.vercel.app/graph?username=OmmPrakashBaral1">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OmmPrakashBaral1&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph"/>
+  </a>
+</div>
 
-- API design patterns
-- Authentication and authorization
-- Database optimization
-- Caching strategies
-- Error handling and logging
-- Backend testing
-
-</details>
-
-<details>
-<summary><b>System Design & Microservices</b></summary>
-
-- Monolithic vs microservices architecture
-- Inter-service communication
-- API gateways
-- Message queues
-- Load balancing
-- Distributed systems fundamentals
-
-</details>
-
-<details>
-<summary><b>Cloud & DevOps</b></summary>
-
-- Container orchestration
-- Automated CI/CD
-- Cloud infrastructure
-- Monitoring and observability
-- Production deployment strategies
-
-</details>
+<p align="center">
+  <i>Check out my official repositories and active commit activity on <a href="https://github.com/OmmPrakashBaral1">GitHub</a>.</i>
+</p>
 
 ---
-
-## 🤝 Let's Connect
 
 <div align="center">
 
-I'm open to meaningful collaborations, backend development opportunities and conversations about software engineering.
+### 💡 "Learn. Build. Improve. Repeat."
 
-<br/>
-
-<a href="https://github.com/OmmPrakashBaral1">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/OmmPrakashBaral1?tab=repositories">
-<img src="https://img.shields.io/badge/My_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Build. Learn. Improve. Repeat.**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:2563EB&height=120&section=footer"/>
+<b>Thanks for exploring my profile! Feel free to connect or star my repositories. ⭐</b>
 
 </div>
