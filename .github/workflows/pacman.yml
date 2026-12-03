@@ -1,0 +1,25 @@
+name: Contribution arcade
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '57 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-pacman
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: visuals-pacman
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
