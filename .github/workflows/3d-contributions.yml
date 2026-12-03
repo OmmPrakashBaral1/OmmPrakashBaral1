@@ -1,0 +1,30 @@
+name: 3D contribution skyline
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-3d
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Stage selected graphics
+        run: |
+          mkdir -p publish/profile-3d-contrib
+          cp profile-3d-contrib/profile-night-view.svg publish/profile-3d-contrib/
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: visuals-3d
+          build_dir: publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
